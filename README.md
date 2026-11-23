@@ -2,7 +2,7 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [LeoVie/aliasses](https://github.com/LeoVie/aliasses) - Git and Bash aliasses (2 weeks ago)
+- [LeoVie/aliasses](https://github.com/LeoVie/aliasses) - Git and Bash aliasses (3 weeks ago)
 - [LeoVie/infection-issue](https://github.com/LeoVie/infection-issue) -  (9 months ago)
 
 #### 🌱 My latest projects
@@ -36,7 +36,7 @@
 
 #### ⭐ Recent Stars
 
-- [LeoVie/cookbook](https://github.com/LeoVie/cookbook) -  (4 weeks ago)
+- [LeoVie/cookbook](https://github.com/LeoVie/cookbook) -  (1 month ago)
 - [themactep/thingino-firmware](https://github.com/themactep/thingino-firmware) - Open-source firmware for Ingenic SoC IP cameras (3 months ago)
 - [d-koppenhagen/2026-02-11-Mind_the_A11y_Gap](https://github.com/d-koppenhagen/2026-02-11-Mind_the_A11y_Gap) - Talk Slides: Mind the A11y Gap - Bridging Accessibility Pitfalls (9 months ago)
 - [schoero/eslint-plugin-better-tailwindcss](https://github.com/schoero/eslint-plugin-better-tailwindcss) - ESLint/Oxlint plugin to help you write better tailwindcss by improving readability with formatting rules and enforcing best practices with linting rules. (1 year ago)
