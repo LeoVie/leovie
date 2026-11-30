@@ -2,7 +2,7 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [LeoVie/aliasses](https://github.com/LeoVie/aliasses) - Git and Bash aliasses (3 weeks ago)
+- [LeoVie/aliasses](https://github.com/LeoVie/aliasses) - Git and Bash aliasses (4 weeks ago)
 - [LeoVie/infection-issue](https://github.com/LeoVie/infection-issue) -  (9 months ago)
 
 #### 🌱 My latest projects
