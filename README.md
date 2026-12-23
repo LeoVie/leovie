@@ -36,7 +36,7 @@
 
 #### ⭐ Recent Stars
 
-- [LeoVie/cookbook](https://github.com/LeoVie/cookbook) -  (1 month ago)
+- [LeoVie/cookbook](https://github.com/LeoVie/cookbook) -  (2 months ago)
 - [themactep/thingino-firmware](https://github.com/themactep/thingino-firmware) - Open-source firmware for Ingenic SoC IP cameras (4 months ago)
 - [d-koppenhagen/2026-02-11-Mind_the_A11y_Gap](https://github.com/d-koppenhagen/2026-02-11-Mind_the_A11y_Gap) - Talk Slides: Mind the A11y Gap - Bridging Accessibility Pitfalls (10 months ago)
 - [schoero/eslint-plugin-better-tailwindcss](https://github.com/schoero/eslint-plugin-better-tailwindcss) - ESLint/Oxlint plugin to help you write better tailwindcss by improving readability with formatting rules and enforcing best practices with linting rules. (2 years ago)
